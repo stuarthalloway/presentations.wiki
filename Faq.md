@@ -1,5 +1,3 @@
-## Frequently Asked Questions
-
 Common questions about having Stuart Halloway speak at your organization. 
 
 ### Can I get the same topic, but in a different format?
