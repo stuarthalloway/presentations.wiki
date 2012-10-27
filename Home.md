@@ -2,7 +2,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 
 ## Keynotes
 
-* [Simplicity Ain't Easy]
+* [Simplicity-Ain't-Easy]
 
 ## Technical Talks
 
