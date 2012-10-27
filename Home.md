@@ -2,7 +2,23 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 
 ## Keynotes
 
-* [Simplicity-Ain't-Easy]
+* [[Datomic, and How We Built It]]
+* [[Evident Code at Scale]]
+* [[Ousterhout's Dichotomy Isn't]]
+* [[Simplicity Ain't Easy]]
+* [[The Impedance Mismatch is Our Fault]]
 
 ## Technical Talks
 
+* [[Clojure in the Field]]
+* [[Codeq: Making Git Repositories Smarter]]
+* [[Concurrent Programming with Clojure]]
+* [[Day of Datomic]]
+* [[Get Logical with Datalog]]
+* [[Perception and Action]]
+
+## Etc.
+
+* [[Stuart Halloway]] bio
+* [[Relevance]] company bio
+* [[FAQ]]
