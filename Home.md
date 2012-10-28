@@ -14,6 +14,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 * [[Codeq: Making Git Repositories Smarter]]
 * [[Concurrent Programming with Clojure]]
 * [[Day of Datomic]]
+* [[Generative Testing]]
 * [[Get Logical with Datalog]]
 * [[Perception and Action]]
 
