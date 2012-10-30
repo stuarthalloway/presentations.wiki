@@ -21,5 +21,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 ## Etc.
 
 * [[Stuart Halloway]] bio
+* [@stuarthalloway](http://twitter.com/stuarthalloway)
 * [[Relevance]] company bio
+* [[Consulting]]
 * [[FAQ]]
