@@ -8,3 +8,6 @@ I know Clojure and Datomic pretty well, including some topics that I have never 
 
 ### I see the talk already has a video online. What happens if I the schedule the same talk again?
 Up to you. The talks evolve over time. If you expect your audience has already watched the content on the web,  let me know and I can make sure to cover significantly different / more advanced ground. Or if a recorded talk is *exactly* what you want, let me know that too, and I can stick to a script.
+
+### Can I get you to work on my Clojure- or Datomic-based project?
+I have only a limited amount of time available for [[consulting]], but I am always on the lookout for interesting projects.
