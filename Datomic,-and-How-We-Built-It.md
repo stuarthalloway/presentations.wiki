@@ -1,3 +1,5 @@
+## Abstract
+
 [Datomic](http://datomic.com) is a database of flexible, time-based facts, supporting queries and joins, with elastic scalability and ACID transactions. Datomic queries run your application process, giving you both declarative and navigational access to your data.  Datomic facts ("datoms") are time-aware and distributed to all system peers, enabling OLTP, analytics, and detailed auditing in real time from a
 single system.
 
@@ -9,3 +11,7 @@ solve those problems. I will then use Datomic to illustrate more general points 
 * the importance of data, and the perils of OO
 * the irony of git, or why developers give themselves better databases than they give their customersc
 * perception, coordination, and reducing the barriers to scale
+
+## Resources
+
+* [Slides](https://github.com/downloads/stuarthalloway/presentations/DatomicCME2012.pdf) from CME Group Technology Conference 2012
