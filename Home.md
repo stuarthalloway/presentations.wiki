@@ -10,6 +10,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 
 ## Technical Talks
 
+* [[Simulation Testing]]
 * [[Clojure in the Field]]
 * [[Codeq: Making Git Repositories Smarter]]
 * [[Concurrent Programming with Clojure]]
