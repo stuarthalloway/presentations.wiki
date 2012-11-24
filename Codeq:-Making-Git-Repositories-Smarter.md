@@ -17,3 +17,4 @@ Codeq is open source (EPL), and on github. It works with Datomic Free.
 ## On the Web
 
 * [Blog post](http://blog.datomic.com/2012/10/codeq.html) introducing codeq
+* Codeq on the [Relevance Podcast](http://thinkrelevance.com/blog/2012/10/12/rich-hickey-podcast-episode-019)
