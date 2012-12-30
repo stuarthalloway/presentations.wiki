@@ -1,4 +1,4 @@
-[@stuarthalloway](http://twitter.com/stuarthalloway) is a founder and CTO of [Relevance](http://thinkrelevance.com). He is a [Clojure](http://clojure.org) committer, and a developer of the
+[@stuarthalloway](http://twitter.com/stuarthalloway) is a founder and President of [Relevance](http://thinkrelevance.com). He is a [Clojure](http://clojure.org) committer, and a developer of the
 [Datomic](http://datomic.com) database.
 
 Stuart has spoken at a variety of industry events, including StrangeLoop, Clojure/conj, EuroClojure, ClojureWest, SpeakerConf, QCon, GOTO, OSCON, RailsConf, RubyConf, JavaOne, and NFJS.
