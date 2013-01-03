@@ -9,7 +9,7 @@ solve those problems. I will then use Datomic to illustrate more general points 
 * the pragmatic adoption of functional programming 
 * how dynamic languages fare in mission- and performance- critical settings
 * the importance of data, and the perils of OO
-* the irony of git, or why developers give themselves better databases than they give their customersc
+* the irony of git, or why developers give themselves better databases than they give their customers
 * perception, coordination, and reducing the barriers to scale
 
 ## Resources
