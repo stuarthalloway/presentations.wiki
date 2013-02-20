@@ -15,6 +15,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 * [[Simulation Testing]]
 * [[edn and Fressian]]
 * [[Codeq: Making Git Repositories Smarter]]
+* [[Introduction to Clojure]]
 * [[Clojure in the Field]]
 * [[Concurrent Programming with Clojure]]
 * [[Day of Datomic]]
