@@ -1,12 +1,12 @@
 ## Abstract
 
-In this talk, you will learn how to think in Clojure, and why you *should* think in Clojure:
+Clojure is a powerful dynamic language that compiles to many target environments, including the JVM, JavaScript, and the CLR. In this talk, you will learn how to think in Clojure, and why you *should* want to.
 
-* Simplicity: Clojure's abstractions are simple and orthogonal. Pure functions, a la carte polymorphism, a uniform update model, and abstractions such as the sequence library let you build cleanly without waste.
-* Power: Clojure's practical approach to JVM interop gives you access not to just libraries, but to the power and performance of the Java platform. 
-* Focus: The use of code-as-data, plus a carefully simplified model of serialization and evaluation, makes Clojure itself highly programmable. Control design patterns, instead of the letting them control you.
+Clojure encourages functional style with persistent data structures, a rich library of pure functions, and powerful processing support via the seq and reducer abstractions.  Clojure implements a reference model for state, where references represent atomic successions of values, and change is encapsulated by value and reference constructors.  This reference model is more substantive and suitable to application development than individual techniques such as Software Transactional Memory (STM) or actors.
 
-Clojure works on all levels. The language is high-level expressive and low-level performant, and the Clojure community is warm, welcoming, and growing fast. Come join the fun.
+The most important single principle behind Clojure is simplicity. Clojure's abstractions are simple and orthogonal. A la carte polymorphism, careful support for names and namespaces, the reference succession model, and a wide selection of small, composable protocols make Clojure programming swift, surgical and accurate.
+
+Clojure's expressiveness does not mean that you have to compromise on power.  It is an explicit design goal of Clojure to provide access to the power of the underlying platform, and for programmers never to have to "drop down" to the platform level for performance-sensitive work.
 
 ## On the Web
 
