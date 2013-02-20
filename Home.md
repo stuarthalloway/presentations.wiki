@@ -12,7 +12,6 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 
 ## Technical Talks
 
-* [[This is Pure Fun]]
 * [[Simulation Testing]]
 * [[edn and Fressian]]
 * [[Codeq: Making Git Repositories Smarter]]
@@ -23,6 +22,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 * [[Generative Testing]]
 * [[Get Logical with Datalog]]
 * [[Perception and Action]]
+* [[Pure Fun]]
 
 ## Etc.
 
