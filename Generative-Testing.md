@@ -1,6 +1,8 @@
 ## Abstract
 
-Traditional automated testing approches combine input generation, execution, output capture, and validation inside the bodies of single functions. Generative testing approaches isolate these steps:
+Traditional automated testing approches combine input generation, execution, output capture, and validation inside the bodies of single functions. Generative testing approaches gain expressive power by isolating these steps.
+
+With generative testing:
 
 * a generator is a declarative description of possible inputs to a function
 * execution is up to your program
