@@ -27,3 +27,8 @@ Since all phases of a simulation are kept in a database, validation can be perfo
 The separation of concerns above, and the use of a versioned, time-aware database, gives simulation great power. Imagine that you get a bug report from the field, and you realize that the bug corresponds to a corner case that you failed to consider. With a simulation-based approach, you can write a new validation for the corner case, and run that validation against your past simulation results, without ever running your actual system.
 
 This talk will introduce simulation testing, walking through a complete example using an open-source simulation library.
+
+## On the Web
+
+* the [Simulant](https://github.com/Datomic/simulant) open source library
+* [2013 DevNexus talk](https://github.com/stuarthalloway/presentations/blob/master/DevNexus2013/Simulant.pdf?raw=true)
