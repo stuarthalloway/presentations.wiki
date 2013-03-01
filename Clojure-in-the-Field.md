@@ -15,4 +15,5 @@ If you are considering whether, or how, to bring Clojure into your organization,
 
 ## On the Web
 
+* [2013 DevNexus talk](https://github.com/stuarthalloway/presentations/blob/master/DevNexus2013/ClojureInTheField2013.pdf?raw=true)
 * an [early iteration](http://www.infoq.com/presentations/Clojure-in-the-Field) of this talk from 2010
