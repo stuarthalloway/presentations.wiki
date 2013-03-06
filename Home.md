@@ -18,6 +18,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 * [[Introduction to Clojure]]
 * [[Clojure in the Field]]
 * [[Concurrent Programming with Clojure]]
+* [[Day of Clojure]]
 * [[Day of Datomic]]
 * [[Generative Testing]]
 * [[Get Logical with Datalog]]
