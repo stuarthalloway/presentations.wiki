@@ -12,3 +12,7 @@ This one-day course will provide an overview of Clojure and the stack around it,
 * [[Perception and Action]]
 * [Concurrency](Concurrent Programming with Clojure) and Parallelism
 * Platform interop on the JVM and the web
+
+## On the Web
+
+* [Programming Clojure](http://pragprog.com/book/shcloj2/programming-clojure)
