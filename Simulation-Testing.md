@@ -32,3 +32,4 @@ This talk will introduce simulation testing, walking through a complete example 
 
 * the [Simulant](https://github.com/Datomic/simulant) open source library
 * [2013 DevNexus talk](https://github.com/stuarthalloway/presentations/blob/master/DevNexus2013/Simulant.pdf?raw=true)
+* [2013 Clojure/West talk](https://github.com/stuarthalloway/presentations/blob/master/ClojureWest2013/Simulant.pdf?raw=true)
