@@ -7,8 +7,9 @@ The Clojure language is the centerpiece of a set of technologies designed from t
 This one-day course will provide an overview of Clojure and the stack around it, including:
 
 * Data ([[edn and Fressian]])
-* Data as Code
-* Funcional Abstractions
+* Code (as Data)
+* Functional Programming
+* Means of Abstraction
 * [[Perception and Action]]
 * [Concurrency](Concurrent Programming with Clojure) and Parallelism
 * Platform interop on the JVM and the web
