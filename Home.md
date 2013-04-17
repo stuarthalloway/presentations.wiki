@@ -9,6 +9,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 * [[Ousterhout's Dichotomy Isn't]]
 * [[Simplicity Ain't Easy]]
 * [[The Impedance Mismatch is Our Fault]]
+* [[Too Lazy To Fail]]
 
 ## Technical Talks
 
