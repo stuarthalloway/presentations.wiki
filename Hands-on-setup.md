@@ -8,4 +8,4 @@ If you are attending a hands-on seminar on Clojure or Datomic, you should bring 
 
 If you are not already proficient with any of the editor/IDE choices above, I would recommend [Clooj](http://dev.clojure.org/display/doc/getting+started+with+Clooj) (limited, but super-easy to install), or [Eclipse + Counterclockwise](http://dev.clojure.org/display/doc/Getting+Started+with+Eclipse+and+Counterclockwise) (the kitchen sink).
 
-Please feel free to [contact](mailto://info@thinkrelevance.com) us if you have any trouble.
+Please feel free to [contact](mailto:info@thinkrelevance.com) us if you have any trouble.
