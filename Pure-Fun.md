@@ -8,4 +8,6 @@ The purpose of "Pure Fun" is to participate in the sheer joy of using computers.
 * Developing a [core wars](https://github.com/lwf/swarmgame) game
 * Visualizing [data](http://keminglabs.com/c2/) from ridiculous sources
 
+## Resources
 
+* [[Pure Fun Bibliography]]
