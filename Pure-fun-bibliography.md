@@ -31,3 +31,15 @@ Founded in 1979, the [Pitchforks](http://dukepitchforks.com/) are the oldest a c
 ### Mike Tompkins
 
 Mike Tompkins has built a [YouTube following](https://www.youtube.com/user/pbpproductions) around his multitrack a cappella recordings.
+
+### TI 99/4A
+
+The [Texas Instruments TI 99/4A](http://en.wikipedia.org/wiki/Texas_Instruments_TI-99/4A) was my first computer.  My current laptop has one million times more RAM.
+
+### Ray Kurzweil
+
+[Ray Kurzweil](http://en.wikipedia.org/wiki/Ray_Kurzweil) is an American author, inventor, futurist, and a director of engineering at Google. Ray believes that medical technology is advancing fast enough that he has a chance to live forever.
+
+### The Singularity
+
+The idea of a technological [singularity](https://en.wikipedia.org/wiki/Technological_singularity) was first advanced by [John von Neumann](https://en.wikipedia.org/wiki/John_von_Neumann). 
