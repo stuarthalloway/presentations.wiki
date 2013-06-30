@@ -72,7 +72,10 @@ My list, significantly inspired by McGonigal's book:
 * Get enough sleep
 * Dance and sing
 * [Deliberate practice](http://www.geoffcolvin.com/books/talent-is-overrated-by-geoff-colvin/) in pursuit of [mastery learning](http://en.wikipedia.org/wiki/Mastery_learning)
-* Mine the past
+* [Mine](http://en.wikipedia.org/wiki/Datalog) the [past](http://www.usingcsp.com/)
 * Embrace arbitrary constraints and contemplate death
 * Choose epic scales
 
+### Relevance
+
+[Relevance](http://thinkrelevance.com/) was founded on July 1, 2003 by [Justin Gehtland](https://twitter.com/jgehtland) and [Stuart Halloway](https://twitter.com/stuarthalloway).  I am in awe of the many terrific people we have worked with, and deeply proud of all we have accomplished in ten years.
