@@ -13,4 +13,4 @@ In fact, simplicity is objective. It has a definition, and an etymology, that ar
 
 ## On the Web
 
-* [Video](http://blip.tv/clojure/stuart-halloway-simplicity-ain-t-easy-4842694) from Clojure/conj, Oct 2010
+* [Video](http://www.youtube.com/watch?v=cidchWg74Y44) from Clojure/conj, Oct 2010
