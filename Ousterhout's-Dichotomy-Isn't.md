@@ -11,4 +11,4 @@ Ousterhout's Dichotomy attempts to split the language world into system and scri
 
 ## On the Web
 
-* [Video](http://blip.tv/clojure/stuart-halloway-ousterhout-s-dichotomy-isn-t-part-2-of-the-simplicity-power-focus-series-5936308) from Clojure/conj, Nov 2011
+* [Video](http://www.youtube.com/watch?v=KZ8u_sWT9Ls) from Clojure/conj, Nov 2011
