@@ -48,6 +48,10 @@ The idea of a technological [singularity](https://en.wikipedia.org/wiki/Technolo
 
 Doomsayers such as [Paul Ehrlich](http://en.wikipedia.org/wiki/The_Population_Bomb) and [Al Gore](https://en.wikipedia.org/wiki/An_Inconvenient_Truth) have long predicted trends dangerous enough to lead to societal collapse.
 
+### Daniel Suarez
+
+[Suarez](http://thedaemon.com/) writes high tech thrillers, and is very concerned about the impact of drone technology on democratic institutions.  The [story](http://www.wired.com/culture/culturereviews/magazine/16-05/pl_print) of his work to self-publish Daemon will simultaneously caution and encourage anyone hoping to make a career as a novelist.
+
 ### The Ehrlich-Simon Bet
 
 The [Ehrlich-Simon Bet](http://blog.longnow.org/02011/10/13/simon-vs-ehrlich-round-2/) is a famous example of a long bet.
@@ -64,6 +68,11 @@ nc-makes-sea-level-rise-illegal/).
 ### Reality is Broken
 
 Jane McGonigal's [Reality is Broken]([http://janemcgonigal.com/my-book/) argues that psychological insights from gaming offer the key to happy, effective engagement with the big challenges we face in life.
+
+### Communicating Sequential Processes
+
+* David Nolen's introduction to [CSP](http://swannodette.github.io/2013/07/12/communicating-sequential-processes/) in the browser
+* Clojure [core.async](http://clojure.com/blog/2013/06/28/clojure-core-async-channels.html)
 
 ### Happiness Hacks
 
