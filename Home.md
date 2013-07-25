@@ -10,9 +10,11 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 * [[Simplicity Ain't Easy]]
 * [[The Impedance Mismatch is Our Fault]]
 * [[Too Lazy To Fail]]
+* [[Pure Fun]]
 
 ## Technical Talks
 
+* [[Narcissistic Design]]: 10 easy steps to complex code and job security
 * [[Simulation Testing]]
 * [[edn and Fressian]]
 * [[Codeq: Making Git Repositories Smarter]]
@@ -24,7 +26,6 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 * [[Generative Testing]]
 * [[Get Logical with Datalog]]
 * [[Perception and Action]]
-* [[Pure Fun]]
 
 ## Etc.
 
