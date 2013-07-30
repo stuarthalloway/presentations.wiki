@@ -50,6 +50,6 @@ transactions always run at the highest isolation level (serialized),
 and the Datalog query language has greater expressive power than the
 relational algebra at the foundation of SQL.
 
-If you among the 99 percent, and manage transactional data of record
+If you are among the 99 percent, and manage transactional data of record
 on the web, Datomic may be a good fit for you.
 
