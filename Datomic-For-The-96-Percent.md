@@ -8,13 +8,14 @@ databases encounter two problems on the web:
   deployment model.  This rigidity creates impedance mismatches both with
   development languages and with emerging cloud strategies.
 
-* SQL databases struggle with the extremely high write volumes that
-  characterize the top four percent of the web, e.g. the Amazons,
-  Facebooks, etc.
+* SQL databases are update-in-place, and forget the history of your data.
 
-Much of the effort of the NoSQL movement has gone to solve the second
+* SQL databases struggle with the extremely high write and/or data volumes 
+  that characterize the largest four percent of database.
+
+Much of the effort of the NoSQL movement has gone to solve the third
 problem, the problem of the four percent, under the mantra "web scale".
-Datomic solves the first problem -- with a flexible information model
+Datomic solves the first two problems -- with a flexible information model
 and a deployment model suited to the dynamic web, and to the cloud.
 
 Datomic is for the ninety-six percent.
@@ -29,6 +30,16 @@ understand.  Entities expose the universal relation as associative
 collections, which correspond directly to the navigable, associative
 style of OO, eliminating the impedance mismatch and the need for
 libraries such as ActiveRecord and Hibernate.
+
+Datomic stores information immutably, and remembers the past. This has 
+two key benefits:
+
+* You can query as-of now, or as-of other points in time, or across
+  a range of time.
+* The database is an immutable, distributed, cache-friendly value that
+  can be queried *locally* from any peer process.  Queries run "over
+  here", in your application process space, not "over there" in  a
+  special database process.  As a result, query scales horizontally.
 
 Datomic's deployment model is designed for a virtualized world.  All
 components of the system are designed from the ground up to be
