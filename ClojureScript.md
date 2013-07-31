@@ -6,7 +6,7 @@ platform (JavaScript, especially running in the browser).
 
 ClojureScript enables browser development that is cheaper, leaner, and
 more performant than JavaScript (and "slightly enhanced JavaScript"
-alternatives), and brings the possibility of sharing code between
+alternatives), and makes it possible to share code between
 client and server side development.
 
 ## What We Will Cover
