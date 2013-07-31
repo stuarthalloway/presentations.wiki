@@ -1,5 +1,5 @@
 * December 3-6, 2013, [The Rich Web Experience](http://therichwebexperience.com/conference/fort_lauderdale/2013/12/home). Multiple talks.
-* All of October, [Barnstorming 2013].  
+* All of October, [[Barnstorming 2013]].  
 * October 14-15, 2013, [EuroClojure 2013](http://euroclojure.com/2013/). Keynote TBD.
 * October 4, 2013, [Reaktor Dev Day](http://reaktordevday.fi/2013/). Keynote TBD.
 * September 13-15, 2013, [New England Software Symposium](https://nofluffjuststuff.com/conference/boston/2013/09/home). Multiple talks.
