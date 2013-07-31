@@ -11,13 +11,13 @@ databases encounter two problems on the web:
   development languages and with emerging cloud strategies.
 
 * SQL databases struggle with the extremely high write volumes that
-  characterize the "One percent" of the web, e.g. the Amazons,
-  FaceBooks, etc. 
+  characterize the "one percent" of the web, e.g. the Amazons,
+  Facebooks, etc. 
 
 Much of the effort of the NoSQL movement has gone to solve the second
 problem, the problem of the one percent, under the mantra "web scale".
-Datomic solves the first problem, with a flexible information model
-and deployment model suited to the dynamic web, and to the cloud.
+Datomic solves the first problem -- with a flexible information model
+and a deployment model suited to the dynamic web, and to the cloud.
 
 Datomic is for the 99 percent.
 
