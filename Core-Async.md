@@ -41,4 +41,4 @@ application development in the browser, with no callbacks in sight.
 * [core.async Announcement](http://clojure.com/blog/2013/06/28/clojure-core-async-channels.html)
 * [Relevance
   Podcast](http://thinkrelevance.com/blog/2013/07/10/rich-hickey-and-core-async-podcast-episode-035)
-  with Rich Hickey discussion core.async
+  with Rich Hickey discussing core.async
