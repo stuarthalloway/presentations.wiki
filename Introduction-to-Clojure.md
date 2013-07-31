@@ -10,5 +10,6 @@ Clojure's expressiveness does not mean that you have to compromise on power.  It
 
 ## On the Web
 
+* [Slides](https://github.com/stuarthalloway/presentations/blob/master/NFJS_June_2013/introduction_to_clojure/IntroClojure.pdf?raw=true) from NFJS
 * [Slides](https://github.com/stuarthalloway/presentations/blob/c52fec2fcb85ffd75e477ea7ce3d3341d6d622f8/NDC2013/IntroClojureNDC.pdf?raw=true) from [NDC Oslo](http://www.ndcoslo.com/)
 * [Programming Clojure](http://pragprog.com/book/shcloj2/programming-clojure) by Stuart Halloway and Aaron Bedra
