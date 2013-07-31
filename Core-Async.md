@@ -2,18 +2,18 @@
 
 The goal of core.async is to decouple producers and consumers of
 information in software, without dictating specific thread or blocking
-semantics, and without introducing callback hell. Also, do all of this
+semantics, and without introducing callback hell. Also, to do all of this
 as a library, portable anywhere you can run a dialect of Clojure.
 
 Queues are a powerful tool for decoupling software
-programs. Unfortunately, platform that have powerful queueing
+programs. Unfortunately, platforms that have powerful queueing
 libraries (e.g. Java) may require blocking threads on the ends of the
 queue.  And the world's biggest platform (JavaScript in the browser)
 doesn't even have queues or threads.
 
 core.async builds upon the work done with [Communicating Sequential
 Processes](http://en.wikipedia.org/wiki/Communicating_sequential_processes),
-and provides
+and provides:
 
 * facilities for independent threads of activity, communicating via
   queue-like *channels* 
@@ -34,7 +34,7 @@ directly to exploring core.async's capabilities:
 
 Finally, we will assemble these primitives into substantial working
 programs, building toward the Holy Grail of async: substantial UI
-application development in the brower, with no callbacks in sight.
+application development in the browser, with no callbacks in sight.
 
 ## Resources
 
