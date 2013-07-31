@@ -1,7 +1,5 @@
 ## Motivation
 
-The 99 percent need web style, not web scale.
-
 Traditional SQL databases have great power, via ACID transactions and
 via a declarative, logic-based query language (SQL).  But SQL
 databases encounter two problems on the web:
@@ -11,26 +9,26 @@ databases encounter two problems on the web:
   development languages and with emerging cloud strategies.
 
 * SQL databases struggle with the extremely high write volumes that
-  characterize the "one percent" of the web, e.g. the Amazons,
-  Facebooks, etc. 
+  characterize the top four percent of the web, e.g. the Amazons,
+  Facebooks, etc.
 
 Much of the effort of the NoSQL movement has gone to solve the second
-problem, the problem of the one percent, under the mantra "web scale".
+problem, the problem of the four percent, under the mantra "web scale".
 Datomic solves the first problem -- with a flexible information model
 and a deployment model suited to the dynamic web, and to the cloud.
 
-Datomic is for the 99 percent.
+Datomic is for the ninety-six percent.
 
 ## What We Will Cover
 
 Datomic's information model is based on a universal relation, and an
 entity abstraction over that relation. The universal relation
 eliminates the join keys and join tables imposed by SQL's plethora of
-*specific* relations, making queries a breeze to write, read, and
+*specific* relations, making queries easier to write, read, and
 understand.  Entities expose the universal relation as associative
 collections, which correspond directly to the navigable, associative
 style of OO, eliminating the impedance mismatch and the need for
-libraries such as ActiveRecord.
+libraries such as ActiveRecord and Hibernate.
 
 Datomic's deployment model is designed for a virtualized world.  All
 components of the system are designed from the ground up to be
@@ -42,7 +40,7 @@ in a distributed storage such as Amazon's DynamoDB, CouchBase, or
 Riak.
 
 Datomic's flexibility comes with the expressive power you know and
-love in SQL databases.  Where the one percent need "web scale", and
+love in SQL databases.  Where the four percent need "web scale", and
 the complex programming model imposed by eventual consistency, most
 programs would be better off with the traditional values: ACID
 transactions and powerful queries.  Datomic gives you these in spades:
@@ -50,6 +48,6 @@ transactions always run at the highest isolation level (serialized),
 and the Datalog query language has greater expressive power than the
 relational algebra at the foundation of SQL.
 
-If you are among the 99 percent, and manage transactional data of record
-on the web, Datomic may be a good fit for you.
+If you are among the ninety-six percent, and manage transactional data
+of record on the web, Datomic may be a good fit for you.
 
