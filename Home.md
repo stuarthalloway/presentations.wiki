@@ -16,17 +16,23 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 
 * [[Narcissistic Design]]: 10 easy steps to complex code and job security
 * [[Clojure in 10 Big Ideas]]
+* [[ClojureScript]]
+* [[Core Async]]
+* [[Datomic For The 96 Percent]]
 * [[Simulation Testing]]
 * [[edn and Fressian]]
 * [[Codeq: Making Git Repositories Smarter]]
 * [[Introduction to Clojure]]
 * [[Clojure in the Field]]
 * [[Concurrent Programming with Clojure]]
-* [[Day of Clojure]]
-* [[Day of Datomic]]
 * [[Generative Testing]]
 * [[Get Logical with Datalog]]
 * [[Perception and Action]]
+
+## Training
+
+* [[Day of Clojure]]
+* [[Day of Datomic]]
 
 ## Etc.
 
