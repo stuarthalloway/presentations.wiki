@@ -12,4 +12,4 @@ follows:
 Our prepared materials are summarized [here](https://github.com/mtnygard/presentations/wiki) and [here](https://github.com/stuarthalloway/presentations/wiki), or feel free to request
 specific topics.
 
-If you are interested in scheduling a meeting, please send an email to info@thinkrelevance.com, subject line: "October Barnstorming". Includes in the body of the message the kind of event you are interested in, as well as possible dates and locations.
+If you are interested in scheduling a meeting, please send an email to info@thinkrelevance.com, subject line: "October Barnstorming". Include in the body of the message the kind of event you are interested in, as well as possible dates and locations.
