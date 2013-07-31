@@ -21,7 +21,8 @@ specific to ClojureScript:
 * Bootstrapping Clojure in JavaScript
 * Calling JavaScript libraries
 * Connecting browsers and REPLs
+* Ending callback hell with [core.async](http://clojure.com/blog/2013/06/28/clojure-core-async-channels.html)
 
 Finally, we will put the pieces together, showing substantial browser
-applications written entirely in ClojureScript, and a brief tour of
+applications written in ClojureScript, and a brief tour of
 the [Pedestal](http://pedestal.io/) framework for web applications.
