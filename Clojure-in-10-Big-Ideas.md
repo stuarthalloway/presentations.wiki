@@ -30,8 +30,8 @@ In this talk, we will approach Clojure via 10 Big Ideas:
 * Datalog
 * core.async
 
-Each of these ideas is valuable and useful a la carte, not necessarily
-only in a Clojure together. Taken together, they beging to fill in the
+Each of these ideas is valuable and useful a la carte, and not necessarily
+only in Clojure. Taken together, they beging to fill in the
 picture of why Clojure is changing the way many programmers think
 about software development.
 
