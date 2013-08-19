@@ -2,7 +2,7 @@
 
 Traditional SQL databases have great power, via ACID transactions and
 via a declarative, logic-based query language (SQL).  But SQL
-databases encounter two problems on the web:
+databases encounter problems on the web:
 
 * SQL databases have a rigid information model, and typically a rigid
   deployment model.  This rigidity creates impedance mismatches both with
