@@ -11,7 +11,7 @@ databases encounter problems on the web:
 * SQL databases are update-in-place, and forget the history of your data.
 
 * SQL databases struggle with the extremely high write and/or data volumes 
-  that characterize the largest four percent of database.
+  that characterize the largest four percent of databases.
 
 Much of the effort of the NoSQL movement has gone to solve the third
 problem, the problem of the four percent, under the mantra "web scale".
