@@ -40,6 +40,5 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 * [@stuarthalloway](http://twitter.com/stuarthalloway)
 * [[Hands On Setup]]
 * [Mugshot](https://github.com/downloads/stuarthalloway/presentations/stuarthalloway.jpg) for conference programs
-* [[Relevance]] company bio
 * [[Consulting]]
 * [[FAQ]]
