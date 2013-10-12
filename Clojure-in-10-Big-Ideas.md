@@ -35,5 +35,6 @@ only in Clojure. Taken together, they begin to fill in the
 picture of why Clojure is changing the way many programmers think
 about software development.
 
+## On the Web
 
-
+* 2013 [RuPy slides](https://github.com/stuarthalloway/presentations/blob/master/Barnstorming_2013/ClojureInTenBigIdeas.pdf?raw=true)
