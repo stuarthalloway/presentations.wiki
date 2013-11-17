@@ -11,8 +11,10 @@ solve those problems. I will then use Datomic to illustrate more general points 
 * the importance of data, and the perils of OO
 * the irony of git, or why developers give themselves better databases than they give their customers
 * perception, coordination, and reducing the barriers to scale
+* human values: courage, pragmatism, and patience
 
 ## Resources
 
+* [Slides](https://github.com/stuarthalloway/presentations/raw/master/SCNA_2013/DatomicAndHowWeBuiltIt.pdf) from SCNA 2013
 * [Video](http://at.pscdn.net/008/00102/videoplatform/kv/121105techconf_close.html) from CME Group Technology Conference 2012
 * [Slides](https://github.com/downloads/stuarthalloway/presentations/DatomicCME2012.pdf) from CME Group Technology Conference 2012
