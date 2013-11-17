@@ -12,5 +12,6 @@ Clojure's immutable, persistent data structures encourage side-effect free progr
 
 ## On the Web
 
+* [2013 DevNexus video](http://www.infoq.com/presentations/Concurrency-Clojure)
 * [2013 DevNexus slides](https://github.com/stuarthalloway/presentations/blob/master/DevNexus2013/Concurrency.pdf)
 * [Video](http://vimeo.com/8672404) from Oredev, Nov 2009
