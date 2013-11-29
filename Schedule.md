@@ -1,4 +1,8 @@
 * December 3-6, 2013, [The Rich Web Experience](http://therichwebexperience.com/conference/fort_lauderdale/2013/12/home). Multiple talks.
+* November 14-16, 2013 [Clojure/conj](http://clojure-conj.org/).  Introducing [data.fressian](https://github.com/clojure/data.fressian).
+* November 8-10, 2013, [Great Lakes Software Symposium](https://nofluffjuststuff.com/conference/chicago/2013/11/home).  Multiple talks.
+* November 8, 2013, [SCNA](http://scna.softwarecraftsmanship.org/).  [[Datomic, and How We Built It]].
+* November 1-3, 2013, [Northern Virginia Software Symposium](https://nofluffjuststuff.com/conference/reston/2013/11/home).  Multiple talks.
 * All of October, [[Barnstorming 2013]].  
 * October 14-15, 2013, [EuroClojure 2013](http://euroclojure.com/2013/). Keynote TBD.
 * October 4, 2013, [Reaktor Dev Day](http://reaktordevday.fi/2013/). Keynote [[Narcissistic Design]].
