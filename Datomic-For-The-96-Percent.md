@@ -62,3 +62,6 @@ relational algebra at the foundation of SQL.
 If you are among the ninety-six percent, and manage transactional data
 of record on the web, Datomic may be a good fit for you.
 
+## Resources
+
+* 2013 [NFJS slides](https://github.com/stuarthalloway/presentations/blob/master/NFJS_Nov_2013/datomic_for_the_96_percent/DatomicForThe96Percent.pdf?raw=true)
