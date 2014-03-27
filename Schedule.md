@@ -1,3 +1,8 @@
+* Apr 25-27, 2014. [Northern Virginia Software Symposium](https://nofluffjuststuff.com/conference/reston/2014/04/home). Multiple talks.
+* Apr 11-12, 2014, [Gateway Software Symposium](https://nofluffjuststuff.com/conference/st_louis/2014/04/home).  Multiple talks. 
+* Apr 4-5, 2014, [New York Software Symposium](https://nofluffjuststuff.com/conference/new_york/2014/04/home). Multiple talks.
+* Mar 14-15, 2014, [Greater Wisconsin Software Symposium](https://nofluffjuststuff.com/conference/madison/2014/03/home). Multiple talks.
+* Feb 28-Mar 2, 2014, [New England Software Symposium](https://nofluffjuststuff.com/conference/boston/2014/02/home). Multiple talks.
 * December 3-6, 2013, [The Rich Web Experience](http://therichwebexperience.com/conference/fort_lauderdale/2013/12/home). Multiple talks.
 * November 14-16, 2013 [Clojure/conj](http://clojure-conj.org/).  Introducing [data.fressian](https://github.com/clojure/data.fressian).
 * November 8-10, 2013, [Great Lakes Software Symposium](https://nofluffjuststuff.com/conference/chicago/2013/11/home).  Multiple talks.
