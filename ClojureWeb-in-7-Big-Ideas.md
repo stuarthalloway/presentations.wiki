@@ -1,7 +1,7 @@
 ## Abstract
 
 The key to understanding Clojure web development is ideas, not language constructs.
-In this talk, we will approach Clojure web development via 10 Big Ideas:
+In this talk, we will approach Clojure web development via 7 Big Ideas:
 
 * edn, not json
 * core.async, not callbacks 
@@ -14,7 +14,7 @@ In this talk, we will approach Clojure web development via 10 Big Ideas:
 ## Detailed Abstract
 
 The key to understanding Clojure web development is ideas, not language constructs.
-In this talk, we will approach Clojure web development via 10 Big Ideas:
+In this talk, we will approach Clojure web development via 7 Big Ideas:
 
 * edn, not json
 * core.async, not callbacks 
