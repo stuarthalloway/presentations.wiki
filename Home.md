@@ -16,6 +16,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 
 * [[Narcissistic Design]]: 10 easy steps to complex code and job security
 * [[Clojure in 10 Big Ideas]]
+* [[ClojureWeb in 7 Big Ideas]]
 * [[ClojureScript]]
 * [[Core Async]]
 * [[Datomic For The 96 Percent]]
