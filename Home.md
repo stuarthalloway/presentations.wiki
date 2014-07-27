@@ -29,6 +29,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 * [[Generative Testing]]
 * [[Get Logical with Datalog]]
 * [[Perception and Action]]
+* [[Transit]]
 
 ## Training
 
