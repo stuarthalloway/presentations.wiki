@@ -1,3 +1,9 @@
+* Oct 23, 104. [All Things Open](http://allthingsopen.org/schedule/). Multiple talks on Clojure.
+* Oct 3-4, 2014. [Twin Cities Software Symposium](https://nofluffjuststuff.com/conference/minneapolis/2014/10/home). Multiple talks.
+* August 28, 2014 [TriClojure](http://www.meetup.com/TriClojure/events/201657312/). [[Datomic for the 96 Percent]].
+* Aug 22-24, 2014. [Research Triangle Software Symposium](https://nofluffjuststuff.com/conference/raleigh/2014/08/home). Multiple talks.
+* Aug 8-10, 2014. [Central Iowa Software Symposium](https://nofluffjuststuff.com/conference/des_moines/2014/08/home). Multiple talks.
+* Jun 6-8, 2014. [Central Ohio Software Symposium](https://nofluffjuststuff.com/conference/columbus/2014/06/schedule). Multiple talks.
 * Apr 25-27, 2014. [Northern Virginia Software Symposium](https://nofluffjuststuff.com/conference/reston/2014/04/home). Multiple talks.
 * Apr 11-12, 2014, [Gateway Software Symposium](https://nofluffjuststuff.com/conference/st_louis/2014/04/home).  Multiple talks. 
 * Apr 4-5, 2014, [New York Software Symposium](https://nofluffjuststuff.com/conference/new_york/2014/04/home). Multiple talks.
