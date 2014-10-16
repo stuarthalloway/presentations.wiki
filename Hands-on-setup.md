@@ -1,6 +1,6 @@
 If you are attending a hands-on seminar on Clojure or Datomic, you should bring a laptop with the following software already installed.
 
-* [Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.6 or later (make sure to get the JDK, not just the JRE)
+* [Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.7 or later (make sure to get the JDK, not just the JRE)
 * [Editor or IDE](http://dev.clojure.org/display/doc/Getting+Started) of your choice.
 * The most recent stable release of [Clojure](http://clojure.org/downloads).
 * The most recent stable release of [Leiningen](http://leiningen.org/).
