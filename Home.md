@@ -4,6 +4,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 
 ## Keynotes
 
+* [[Adopting Clojure]]
 * [[Datomic, and How We Built It]]
 * [[Evident Code at Scale]]
 * [[Ousterhout's Dichotomy Isn't]]
