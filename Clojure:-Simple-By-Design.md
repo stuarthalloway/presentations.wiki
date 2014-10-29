@@ -6,7 +6,7 @@ Simplicity is a powerful technique for writing better programs, programs that ha
 
 * concision: write programs 5-10x smaller than before
 * robustness: easily write programs that work correctly
-* generality: use the sample simple ideas over and over, instead of masses and masses of redundant classes
+* generality: use the same simple ideas over and over, instead of masses and masses of redundant classes
 * agility: add new capabilities with ease
 
 In this talk, we will introduce Clojure, and introduce Simplicity via concrete examples from
