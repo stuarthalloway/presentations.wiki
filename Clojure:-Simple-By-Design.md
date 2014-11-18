@@ -18,3 +18,7 @@ In this talk, we will introduce Clojure, and introduce Simplicity via concrete e
 We will then show how these ideas (and others) lead to concision, robustness, generality, and agility.
 
 Finally, we will talk about the production of Clojure: how these ideas translate into a distinctive style of managing an open-source project.
+
+## On the Web
+
+* 2014 [All Things Open slides](https://github.com/stuarthalloway/presentations/blob/master/Nov2014/ClojureSimpleByDesign.pdf?raw=true)
