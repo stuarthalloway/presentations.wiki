@@ -18,3 +18,6 @@ That is a powerful story in itself, but the advantages of Clojure increase with 
 
 Finally, we will look at what everybody else is saying, reporting on business and open source projects using Clojure. 
 
+## Resources
+
+* [Slides](https://github.com/stuarthalloway/presentations/raw/master/Nov2014/ClojureSimpleByDesign.pdf) from Nov 2014
