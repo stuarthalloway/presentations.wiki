@@ -45,3 +45,7 @@ maintain it.
 * Write *lots* of unit tests.
 * Leverage context.
 * Update information in place.
+
+## On the Web
+
+* [Slides](https://github.com/stuarthalloway/presentations/blob/master/NFJS_Nov_2013/narcissistic_design_10_steps_to_complex_code_and_job_security=true)
