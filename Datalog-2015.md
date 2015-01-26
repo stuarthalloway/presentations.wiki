@@ -1,10 +1,8 @@
 ## Abstract
 
-Datalog has been a signature feature of
-[Datomic](http://www.datomic.com/) since day one, and in 2015 Datomic
-Datalog has gotten even better.  In this talk, we will cover the
-basics of Datomic Datalog, and look at 2015's enhancements, both in
-the core language and in how Datalog fits into application code.
+Datalog is a deductive query system combining a database of facts with a set of rules for deriving new facts from existing facts and other rules. Datalog has been a signature feature of
+[Datomic](http://www.datomic.com/) since day one, and the 2015 releases of Datomic
+add additional expressiveness for hierarchical selection, disjunction, and negation.  In this talk, we will cover the basics of Datomic Datalog, and then dive into the latest enhancements, both in the core language and in how Datalog fits into application code.
 
 Datalog queries have the expressive power of SQL + recursion, and so
 are a good fit for systems that want "the power of SQL" but more
