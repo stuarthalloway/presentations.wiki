@@ -28,6 +28,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 * [[ClojureScript]]
 * [[Core Async]]
 * [[Datomic For The 96 Percent]]
+* [[Architectural Briefings]]
 * [[Simulation Testing]]
 * [[edn and Fressian]]
 * [[Codeq: Making Git Repositories Smarter]]
