@@ -36,8 +36,10 @@ Finally, we will assemble these primitives into substantial working
 programs, building toward the Holy Grail of async: substantial UI
 application development in the browser, with no callbacks in sight.
 
-## Resources
+## On the WEb
 
+* 2015 [PhillyETE slides](https://github.com/stuarthalloway/presentations/blob/master/PhillyETE_2015/core-async.pdf?raw=true)
+* [Webinar](http://go.cognitect.com/core_async_webinar_recording) with David Nolen
 * [core.async Announcement](http://clojure.com/blog/2013/06/28/clojure-core-async-channels.html)
 * [Relevance
   Podcast](http://thinkrelevance.com/blog/2013/07/10/rich-hickey-and-core-async-podcast-episode-035)
