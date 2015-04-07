@@ -36,7 +36,7 @@ Finally, we will assemble these primitives into substantial working
 programs, building toward the Holy Grail of async: substantial UI
 application development in the browser, with no callbacks in sight.
 
-## On the WEb
+## On the Web
 
 * 2015 [PhillyETE slides](https://github.com/stuarthalloway/presentations/blob/master/PhillyETE_2015/core-async.pdf?raw=true)
 * [Webinar](http://go.cognitect.com/core_async_webinar_recording) with David Nolen
