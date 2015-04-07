@@ -24,3 +24,7 @@ as well as some more recent enhancements:
 
 * [pulling](http://docs.datomic.com/pull.html) hierarchical and nested information
 * [negation and disjunction](http://blog.datomic.com/2015/01/datalog-enhancements.html)
+
+## On the Web
+
+* 2015 [PhillyETE slides](https://github.com/stuarthalloway/presentations/blob/master/PhillyETE_2015/datalog.pdf?raw=true)
