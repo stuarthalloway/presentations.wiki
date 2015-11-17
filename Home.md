@@ -11,6 +11,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 
 * [[Adopting Clojure]]
 * [[Datomic, and How We Built It]]
+* [[Debugging with the Scientific Method]]
 * [[Evident Code at Scale]]
 * [[Ousterhout's Dichotomy Isn't]]
 * [[Simplicity Ain't Easy]]
