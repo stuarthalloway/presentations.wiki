@@ -21,6 +21,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 
 ## Technical Talks
 
+* [[Agility & Robustness: Clojure + spec]]
 * [[Datalog 2015]]
 * [[Clojure: Simple By Design]]
 * [[Narcissistic Design]]: 10 easy steps to complex code and job security
