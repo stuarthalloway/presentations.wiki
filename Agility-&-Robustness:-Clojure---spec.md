@@ -9,8 +9,8 @@ This talk demonstrates an approach to agile development of robust programs using
 With Clojure, you can rapidly develop robust and reusable programs using
 
 - [interactive development](http://clojure.org/about/dynamic) at the REPL
-- dynamic typing
 - [immutable data and pure functions](http://clojure.org/about/functional_programming)
+- [code as data](http://clojure.org/about/lisp)
 
 Clojure's new spec library augments these approaches. Developing with spec is *declarative*, *predicative*, *layered*, *robust*, and *integrated* with Clojure.
 
