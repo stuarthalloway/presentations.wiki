@@ -7,6 +7,12 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 * [Day of Datomic](http://www.datomic.com/training.html)
 * [Clojure Inside Out](http://shop.oreilly.com/product/0636920030409.do) with Neal Ford
 
+## Spec Screencasts
+
+* [Leverage](http://blog.cognitect.com/blog/2016/7/13/screencast-spec-leverage)
+* [Testing](http://blog.cognitect.com/blog/2016/7/26/clojure-spec-screencast-testing)
+* [Customizing Generators](http://blog.cognitect.com/blog/2016/8/10/clojure-spec-screencast-customizing-generators)
+
 ## Keynotes
 
 * [[Adopting Clojure]]
