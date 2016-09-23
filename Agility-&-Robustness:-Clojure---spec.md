@@ -23,6 +23,8 @@ instrumentation.
 
 ## Related Content
 
+* [2016 StrangeLoop video](https://www.youtube.com/watch?v=VNTQ-M_uSo8)
+* [2016 JavaOne slides](https://github.com/stuarthalloway/presentations/blob/master/JavaOne/ClojureSpecJavaOne2016.pdf?raw=true)
 * spec [Overview and Rationale](https://clojure.org/about/spec)
 * detailed [guide](https://clojure.org/guides/spec) to using spec
 * this talk builds on the ideas presented by Rich Hickey in [Clojure Made Simple](https://www.youtube.com/watch?v=VSdnJDO-xdg) at JavaOne in 2015
