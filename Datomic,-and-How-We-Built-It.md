@@ -15,7 +15,7 @@ solve those problems. I will then use Datomic to illustrate more general points 
 
 ## Resources
 
-* [Slides](https://github.com/stuarthalloway/presentations/raw/master/DevNexus2017/DatomicAndHow2017.pdf) from DevNexus 2013
+* [Slides](https://github.com/stuarthalloway/presentations/raw/master/DevNexus2017/DatomicAndHow2017.pdf) from Devnexus 2013
 * [Slides](https://github.com/stuarthalloway/presentations/raw/master/SCNA_2013/DatomicAndHowWeBuiltIt.pdf) from SCNA 2013
 * [Video](http://at.pscdn.net/008/00102/videoplatform/kv/121105techconf_close.html) from CME Group Technology Conference 2012
 * [Slides](https://github.com/downloads/stuarthalloway/presentations/DatomicCME2012.pdf) from CME Group Technology Conference 2012
