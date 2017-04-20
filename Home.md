@@ -27,6 +27,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 
 ## Technical Talks
 
+* [[REPL Driven Development]]
 * [[The Ten Rules of Schema Growth]]
 * [[Simplifying ETL with Clojure & Datomic]]
 * [[Agility & Robustness: Clojure + spec]]
