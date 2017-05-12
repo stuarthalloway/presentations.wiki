@@ -3,32 +3,19 @@
 The key to understanding Clojure is ideas, not language constructs.
 In this talk, we will approach Clojure via 10 Big Ideas:
 
-* edn
-* Persistent Data Structures
-* Atomic Success Model
-* Seqs
-* Protocols
-* ClojureScript
-* Reducers
-* core.logic
-* Datalog
-* core.async
+* [Extensible Data Notation](https://github.com/edn-format/edn)
+* [Persistent Data Structures](https://clojure.org/reference/data_structures)
+* [Sequences](https://clojure.org/reference/sequences)
+* [Transducers](https://clojure.org/reference/transducers)
+* [Specification](https://clojure.org/about/spec)
+* [Dynamic Development](https://clojure.org/about/dynamic)
+* [Async Programming](http://clojure.com/blog/2013/06/28/clojure-core-async-channels.html)
+* [Protocols](https://clojure.org/reference/protocols)
+* [ClojureScript](https://clojurescript.org/)
+* [Logic](http://docs.datomic.com/query.html) [Programming](https://github.com/clojure/core.logic)
+* [Atomic Succession Model](https://clojure.org/about/concurrent_programming)
 
-## Detailed Abstract
-
-The key to understanding Clojure is ideas, not language constructs.
-In this talk, we will approach Clojure via 10 Big Ideas:
-
-* edn
-* Persistent Data Structures
-* Atomic Success Model
-* Seqs
-* Protocols
-* ClojureScript
-* Reducers
-* core.logic
-* Datalog
-* core.async
+(Yes, I know that is 11 ideas. Think of it as a 10% free idea surplus.)
 
 Each of these ideas is valuable and useful a la carte, and not necessarily
 only in Clojure. Taken together, they begin to fill in the
