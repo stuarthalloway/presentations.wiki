@@ -1,3 +1,9 @@
+* Oct 26-27, 2018. [Gig City Elixir](https://www.gigcityelixir.com/). TBA.
+* May 21-22, 2018. [Deconstruct](https://www.deconstructconf.com/). TBA.
+* Oct 12, 2017 [Clojure/conj](http://2017.clojure-conj.org/schedule/). [Datomic Made Easy](https://www.youtube.com/watch?v=Ljvhjei3tWU).
+* Jun 21, 2017. [Chicago Clojure](https://vimeo.com/223309989). REPL-Driven Development.
+* Dec 1, 2016. [Clojure/conj](http://2016.clojure-conj.org/schedule/). [Simplifying ETL With Clojure and Datomic](https://www.youtube.com/watch?v=oOON--g1PyU).
+* Sept 26-28, 2016. [Strange Loop](https://www.thestrangeloop.com/2016/agility-and-robustness-clojure-spec.html). Agility & Robustness: Clojure spec.
 * Apr 19, 2015. [Northern Virginia Software Symposium](https://nofluffjuststuff.com/conference/reston/2015/04/home).  Clojure and Datomic.
 * Apr 7, 2015. [Philly ETE](http://phillyemergingtech.com/speakers/stuart-halloway/). Datomic and core.async.
 * Oct 23, 2014. [All Things Open](http://allthingsopen.org/schedule/). Multiple talks on Clojure.
