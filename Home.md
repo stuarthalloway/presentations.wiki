@@ -15,6 +15,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 
 ## Keynotes
 
+* [[Aim Small, Miss Small]]
 * [[Adopting Clojure]]
 * [[Datomic, and How We Built It]]
 * [[Debugging with the Scientific Method]]
