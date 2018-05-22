@@ -1,3 +1,7 @@
+## Resources
+
+* [Slides](https://github.com/stuarthalloway/presentations/raw/master/Deconstruct/AimSmallMissSmall.pdf) from May 2018
+
 ## Abstract
 
 We have tons of tools and practices to help us write correct programs, including:
@@ -32,8 +36,3 @@ and then plan to miss anyway:
 
 This talk will show you how.
 
-## Resources
-
-## Resources
-
-* [Slides](https://github.com/stuarthalloway/presentations/raw/master/Deconstruct/AimSmallMissSmall.pdf) from May 2018
