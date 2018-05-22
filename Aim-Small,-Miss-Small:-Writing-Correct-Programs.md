@@ -31,3 +31,9 @@ and then plan to miss anyway:
 * divide and conquer when things go wrong
 
 This talk will show you how.
+
+## Resources
+
+## Resources
+
+* [Slides](https://github.com/stuarthalloway/presentations/raw/master/Deconstruct/AimSmallMissSmall.pdf) from May 2018
