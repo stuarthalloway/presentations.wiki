@@ -31,7 +31,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 * [[Datomic Ions]]
 * [[REPL Driven Development]]
 * [[The Ten Rules of Schema Growth]]
-* [[Simplifying ETL with Clojure & Datomic]]
+* [Simplifying ETL with Clojure & Datomic](Simplifying-ETL-with-Clojure-&-Datomic)
 * [[Agility & Robustness: Clojure + spec]]
 * [[Datalog 2015]]
 * [[Clojure: Simple By Design]]
