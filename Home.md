@@ -28,6 +28,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 
 ## Technical Talks
 
+* [[Datomic Ions]]
 * [[REPL Driven Development]]
 * [[The Ten Rules of Schema Growth]]
 * [[Simplifying ETL with Clojure & Datomic]]
