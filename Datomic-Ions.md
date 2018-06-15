@@ -1,3 +1,9 @@
+## Resources
+
+* [Slides](https://github.com/stuarthalloway/presentations/raw/master/2018-06-DatomicIons.pdf) from the [Jun 2016 TriClojure presentation](https://www.meetup.com/TriClojure/events/251557236/)
+
+## Abstract
+
 [Ions](https://docs.datomic.com/cloud/ions/ions.html) let you develop applications for the cloud by deploying your code to a running [Datomic Cloud compute group](https://docs.datomic.com/cloud/whatis/architecture.html#primary-compute-resources). You can focus on your application logic, writing ordinary Clojure functions, and the ion tooling and infrastructure handles the deployment and execution details. You can leverage your code both inside Datomic transactions and queries, and from the world at large via built-in support for [AWS Lambda](https://aws.amazon.com/lambda/).
 
 ## Benefits Of Ions
