@@ -2,6 +2,8 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 
 [[Schedule]] of talks
 
+[![IMAGE ALT TEXT](https://img.youtube.com/vi/FihU5JxmnBg/0.jpg)](https://www.youtube.com/watch?v=FihU5JxmnBg "Debugging with the Scientific Method")
+
 ## Training Course Videos
 
 * [Day of Datomic](http://www.datomic.com/training.html)
