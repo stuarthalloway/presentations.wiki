@@ -1,5 +1,10 @@
+[![IMAGE ALT TEXT](https://img.youtube.com/vi/3BRO-Xb32Ic/0.jpg)](http://www.youtube.com/watch?v=3BRO-Xb32Ic "Datomic Ions")
+
+* No 29-Dec 1, 2018. [Clojure/conj](http://2018.clojure-conj.org/). Day of Datomic.
 * Oct 26-27, 2018. [Gig City Elixir](https://www.gigcityelixir.com/). TBA.
-* May 21-22, 2018. [Deconstruct](https://www.deconstructconf.com/). TBA.
+* Sept 26-28, 2018 [StrangeLoop](https://www.thestrangeloop.com/). Running with Scissors: Live Coding with Data.
+* Sept 26-28, 2018 [StrangeLoop](https://www.thestrangeloop.com/). Day of Datomic.
+* May 21-22, 2018. [Deconstruct](https://www.deconstructconf.com/). Aim Small, Miss Small. Writing Correct Programs.
 * Oct 12, 2017 [Clojure/conj](http://2017.clojure-conj.org/schedule/). [Datomic Made Easy](https://www.youtube.com/watch?v=Ljvhjei3tWU).
 * Jun 21, 2017. [Chicago Clojure](https://vimeo.com/223309989). REPL-Driven Development.
 * Dec 1, 2016. [Clojure/conj](http://2016.clojure-conj.org/schedule/). [Simplifying ETL With Clojure and Datomic](https://www.youtube.com/watch?v=oOON--g1PyU).
