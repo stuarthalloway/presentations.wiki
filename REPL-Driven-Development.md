@@ -10,3 +10,7 @@ Some of the implications of this are obvious, while others are less so. This tal
 * on-the-fly data visualization
 * exploring Java libraries
 * saving your work
+
+## On the Web
+
+* [2017 Chicago Clojure video](https://vimeo.com/223309989)
