@@ -23,6 +23,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 * [[Debugging with the Scientific Method]]
 * [[Evident Code at Scale]]
 * [[Ousterhout's Dichotomy Isn't]]
+* [[Stewardship Made Easy]]
 * [[Simplicity Ain't Easy]]
 * [[The Impedance Mismatch is Our Fault]]
 * [[Too Lazy To Fail]]
