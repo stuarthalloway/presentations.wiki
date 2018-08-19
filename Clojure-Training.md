@@ -5,7 +5,7 @@ every year at [Clojure/conj](http://clojure-conj.org) and other venues around th
 
 Learn Clojure from the source. The people who:
 
-* created the language,
+* created the language
 * [wrote the first book](https://pragprog.com/book/shcloj3/programming-clojure-third-edition)
 * developed the first training materials
 * have supported Clojure consistently [for over a decade](https://www.youtube.com/watch?v=2V1FtfBDsLU).
