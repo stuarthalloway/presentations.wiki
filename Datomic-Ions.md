@@ -1,6 +1,6 @@
 ## Resources
 
-* [Slides](https://github.com/stuarthalloway/presentations/raw/master/2018-06-DatomicIons.pdf) from the [Jun 2018 TriClojure presentation](https://www.meetup.com/TriClojure/events/251557236/)
+* [Video](https://www.youtube.com/watch?v=3BRO-Xb32Ic) and [Slides](https://github.com/stuarthalloway/presentations/raw/master/2018-06-DatomicIons.pdf) from the [Jun 2018 TriClojure presentation](https://www.meetup.com/TriClojure/events/251557236/)
 
 ## Abstract
 
