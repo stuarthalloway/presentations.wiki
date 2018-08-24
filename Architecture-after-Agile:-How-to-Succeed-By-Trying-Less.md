@@ -1,8 +1,5 @@
 ## Abstract
 
-We can learn from the oversights of the agile model and do a better
-job at software architecture.
-
 The agile movement is an important and welcome corrective to [Big
 Design Up Front](https://en.wikipedia.org/wiki/Big_Design_Up_Front)
 models like the [waterfall
