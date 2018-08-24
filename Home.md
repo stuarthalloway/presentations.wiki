@@ -19,6 +19,7 @@ This wiki is a catalog of presentations developed by Stuart Halloway. [Contact m
 
 * [[Aim Small, Miss Small: Writing Correct Programs]]
 * [[Adopting Clojure]]
+* [[Architecture after Agile: How to Succeed By Trying Less]]
 * [[Datomic, and How We Built It]]
 * [[Debugging with the Scientific Method]]
 * [[Evident Code at Scale]]
