@@ -4,6 +4,7 @@ This wiki is a catalog of presentations etc. developed by [@stuarthalloway](http
 * [[Training Courses]]
 * [[Screencasts]]
 * [[Conference Talks]]
+* [[Books]]
 * [[Stuart Halloway]] bio
 * [[Hands On Setup]]
 * [Mugshot](https://github.com/downloads/stuarthalloway/presentations/stuarthalloway.jpg) for conference programs
