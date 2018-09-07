@@ -9,7 +9,7 @@ model](https://en.wikipedia.org/wiki/Waterfall_model). But the
 [heroic and
 costly effort](https://en.wikipedia.org/wiki/Agile_software_development#Lack_of_overall_product_design).
 
-Without design, agile methods will founder when they encounter
+Without design, agile methods will flounder when they encounter
 novel problems. This talk will augment agility with some
 principles for designing systems. Along the way you will see
 
