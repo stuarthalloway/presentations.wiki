@@ -15,6 +15,7 @@
 
 ## Technical Talks
 
+* [[Running with Scissors]]: Live Coding with Data
 * [[Datomic Ions]]
 * [[REPL Driven Development]]
 * [[The Ten Rules of Schema Growth]]
