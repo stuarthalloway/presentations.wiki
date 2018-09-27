@@ -5,3 +5,7 @@ There are few novel features of programming languages, but each combination has 
 Over more than a decade, we have developed an effective approach to writing code in Clojure whose power comes from _composing_ many of its key features. As different as Clojure programs are from e.g. Java programs, so to can and should be the development experience. You are not in Kansas anymore!
 
 This talk presents a demonstration of the leverage you can get when writing programs in Clojure, with examples, based on my experiences as a core developer of [Clojure](https://clojure.org/about/rationale) and [Datomic](https://www.datomic.com/).
+
+### Slides
+
+* [2018 StrangeLoop](https://github.com/stuarthalloway/presentations/blob/master/StrangeLoop2018/RunningWithScissors.pdf?raw=true)
