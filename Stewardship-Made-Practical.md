@@ -3,3 +3,6 @@ alike.
 
 There are many reasons for Clojure's success, but in this talk I want to emphasize just one: stewardship. Open source stewardship can be difficult and emotionally draining, but I will show you how to maintain balance, stay effective, and have fun stewarding open-source software.
 
+## On the Web
+
+* [slides](https://github.com/stuarthalloway/presentations/raw/master/GigCityElixir_2018/Stewardship.pdf) from [Gig City Elixir 2018](https://www.gigcityelixir.com/)
