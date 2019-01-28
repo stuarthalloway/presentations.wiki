@@ -5,4 +5,6 @@ There are many reasons for Clojure's success, but in this talk I want to emphasi
 
 ## On the Web
 
+* [video](https://www.youtube.com/watch?v=GXgbV7jB_Bc) from Chadev, Jan 2019
+* [slides](https://github.com/stuarthalloway/presentations/raw/master/Chadev_2019/StewardshipMadePractical.pdf) from [Chadev](https://www.meetup.com/chadevs/)
 * [slides](https://github.com/stuarthalloway/presentations/raw/master/GigCityElixir_2018/Stewardship.pdf) from [Gig City Elixir 2018](https://www.gigcityelixir.com/)
