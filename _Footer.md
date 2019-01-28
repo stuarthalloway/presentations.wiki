@@ -1,1 +1,1 @@
-Register now for [Clojure/conj](http://2018.clojure-conj.org/) Noc 29-Dec 1, 2018
+Watch [Stewardship Made Practical](https://www.youtube.com/watch?v=GXgbV7jB_Bc)
