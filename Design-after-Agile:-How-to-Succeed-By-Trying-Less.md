@@ -17,3 +17,7 @@ principles for designing systems. Along the way you will see
 * the tools of the trade (hint: not code!)
 * processes that you can employ to improve your skills
 * stories from real projects: good, bad, and ugly
+
+## On the web
+
+* [slides](https://github.com/stuarthalloway/presentations/raw/master/SACON_2019/DesignAfterAgile.pdf) from O'Reilly Software Architecture Conference, Feb 2019
