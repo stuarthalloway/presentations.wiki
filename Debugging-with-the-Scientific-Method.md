@@ -17,6 +17,7 @@ See the [video](https://www.youtube.com/watch?v=FihU5JxmnBg) of this talk from C
 
 ## Resources
 
+* [Slides](https://github.com/stuarthalloway/presentations/raw/master/DevNexus2019/DebuggingScientificMethod.pdf) from Mar 2019
 * [Slides](https://github.com/stuarthalloway/presentations/raw/master/Conj_2015/DebuggingWithTheScientificMethod.pdf) from Nov 2015
 
 ## Other Resources
