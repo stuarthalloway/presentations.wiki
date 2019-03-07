@@ -1,4 +1,5 @@
-* Mar 7, 2018. [DevNexus](https://devnexus.com). [[Debugging with the Scientific Method]].
+* Mar 7, 2019. [DevNexus](https://devnexus.com). [[Debugging with the Scientific Method]].
+* FEb 6, 2019. [O'Reilly SA Con](https://www.oreilly.com/ideas/design-after-agile-how-to-succeed-by-trying-less)[[Design after Agile: How to Succeed By Trying Less]].
 * No 29-Dec 1, 2018. [Clojure/conj](http://2018.clojure-conj.org/). Day of Datomic.
 * Oct 26-27, 2018. [Gig City Elixir](https://www.gigcityelixir.com/). TBA.
 * Sept 26-28, 2018 [StrangeLoop](https://www.thestrangeloop.com/). Running with Scissors: Live Coding with Data.
