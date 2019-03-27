@@ -16,3 +16,4 @@ In this talk, I will explore how Clojure and Datomic can be used for ETL by conv
 ## Resources
 
 * [Slides](https://github.com/stuarthalloway/presentations/raw/master/Conj_2016/ETL.pdf) from Nov 2016
+* [Code](https://github.com/Datomic/mbrainz-importer)
