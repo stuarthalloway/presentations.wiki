@@ -7,6 +7,7 @@
 * [[Design after Agile: How to Succeed By Trying Less]]
 * [[Evident Code at Scale]]
 * [[Ousterhout's Dichotomy Isn't]]
+* [[Sherlock Holmes, Consulting Developer]]
 * [[Stewardship Made Practical]]
 * [[Simplicity Ain't Easy]]
 * [[The Impedance Mismatch is Our Fault]]
