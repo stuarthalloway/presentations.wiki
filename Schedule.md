@@ -1,7 +1,9 @@
+* Aug 31, 2019. [Clojure/South](https://clojure-south.com). [[Sherlock Holmes, Consulting Developer]].
+* Aug 26, 2019. [Nubank](https://nubank.com.br/en/). [[Stewardship Made Practical]].
 * Mar 7, 2019. [DevNexus](https://devnexus.com). [[Debugging with the Scientific Method]].
 * Feb 6, 2019. [O'Reilly SA Con](https://www.oreilly.com/ideas/design-after-agile-how-to-succeed-by-trying-less). [[Design after Agile: How to Succeed By Trying Less]].
 * No 29-Dec 1, 2018. [Clojure/conj](http://2018.clojure-conj.org/). Day of Datomic.
-* Oct 26-27, 2018. [Gig City Elixir](https://www.gigcityelixir.com/). TBA.
+* Oct 26-27, 2018. [Gig City Elixir](https://www.gigcityelixir.com/). [[Stewardship Made Practical]].
 * Sept 26-28, 2018 [StrangeLoop](https://www.thestrangeloop.com/). [[Running with Scissors]]: Live Coding with Data.
 * Sept 26-28, 2018 [StrangeLoop](https://www.thestrangeloop.com/). Day of Datomic.
 * May 21-22, 2018. [Deconstruct](https://www.deconstructconf.com/). Aim Small, Miss Small. Writing Correct Programs.
