@@ -34,6 +34,7 @@
 * November 1-3, 2013, [Northern Virginia Software Symposium](https://nofluffjuststuff.com/conference/reston/2013/11/home).  Multiple talks.
 * All of October, [[Barnstorming 2013]].  
 * October 14-15, 2013, [EuroClojure 2013](http://euroclojure.com/2013/). Keynote TBD.
+* October 11-13, 2013, [RuPy 2013](https://rupy.eu). [Clojure in 10 Big Ideas](https://youtu.be/noiGVQoyYHw).
 * October 4, 2013, [Reaktor Dev Day](http://reaktordevday.fi/2013/). Keynote [[Narcissistic Design]].
 * September 13-15, 2013, [New England Software Symposium](https://nofluffjuststuff.com/conference/boston/2013/09/home). Multiple talks.
 * September 6-8, 2013, [Pacific Northwest Software Symposium](https://nofluffjuststuff.com/conference/seattle/2013/09/home). Multiple talks.
