@@ -44,3 +44,4 @@
 * March 18-20, 2012, [Clojure/West](http://clojurewest.org/).
 * February 26, 2013, 37 Signals. Datomic.
 * February 18, 2013, [DevNexus](http://devnexus.com/s/schedule).  [[Clojure in the Field]], [[Concurrent Programming with Clojure]], and [[Simulation Testing]]
+* November 6, 2009, [Øredev](https://oredev.org). [Concurrent Programming with Clojure](https://vimeo.com/8672404).
