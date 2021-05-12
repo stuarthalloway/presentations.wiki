@@ -16,6 +16,7 @@
 
 ## Technical Talks
 
+* [[Better Bug Reports]]
 * [[Running with Scissors]]: Live Coding with Data
 * [[Datomic Ions]]
 * [[REPL Driven Development]]
