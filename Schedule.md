@@ -1,4 +1,4 @@
-* May 11, 2021. [Clojure BR](https://www.eventbrite.com.br/e/meetup-clojure-br-2a-edicao-tickets-151268019719). [[Better Bug Reports]]
+* May 11, 2021. [Clojure BR](https://www.eventbrite.com.br/e/meetup-clojure-br-2a-edicao-tickets-151268019719). [[Better Bug Reports]].
 * Aug 31, 2019. [Clojure/South](https://clojure-south.com). [[Sherlock Holmes, Consulting Developer]].
 * Aug 26, 2019. [Nubank](https://nubank.com.br/en/). [[Stewardship Made Practical]].
 * Mar 7, 2019. [DevNexus](https://devnexus.com). [[Debugging with the Scientific Method]].
