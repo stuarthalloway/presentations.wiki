@@ -1,4 +1,4 @@
-I am a [Clojure](https://clojure.org) committer, and was lead developer and later architect of the [Datomic](https://www.datomic.com) database. I cofounded [Relevance](https://thinkrelevance.com)) [2003] and [Cognitect](https://cognitect.com) [2013]. In 2020 we [sold Cognitect to Nubank](https://www.cognitect.com/blog/2020/07/23/Cognitect-Joins-Nubank), where I was a Distinguished Engineer for six years.
+I am a [Clojure](https://clojure.org) committer, and was lead developer and later architect of the [Datomic](https://www.datomic.com) database. I cofounded [Relevance](https://thinkrelevance.com) [2003] and [Cognitect](https://cognitect.com) [2013]. In 2020 we [sold Cognitect to Nubank](https://www.cognitect.com/blog/2020/07/23/Cognitect-Joins-Nubank), where I was a Distinguished Engineer for six years.
 
 I have spoken at a variety of industry events, including StrangeLoop, Clojure/conj, EuroClojure, ClojureWest, SpeakerConf, QCon, GOTO, OSCON, RailsConf, RubyConf, JavaOne, and NFJS.
 
