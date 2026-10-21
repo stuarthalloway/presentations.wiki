@@ -1,13 +1,8 @@
-Common questions about having Stuart Halloway speak at your organization. 
+### What does it mean that you are on sabbatical?
 
-### Can I get the same topic, but in a different format?
-Probably. I can't shut up about topics I care about, so longer is typically doable. If you see something described as a talk, but want a one day training course or something like that, [ping me](mailto:stu@thinkrelevance.com) and we can discuss options.
+In August 2026 I decided to focus my life on activities that are at the intersection of (a) meaningful to me personally and (b) beneficial to my vision of a good society. This may end up looking like retirement, or far from it. It certainly is going to begin with taking time to be still and listen. It probably will turn into startin' somethin'. 
 
-### Can I request a topic?
-I know Clojure and Datomic pretty well, including some topics that I have never gotten around to delivering a talk on. Let me know, I am always curious what people are interested in.
+### Why is your website a wiki about presentations?
 
-### I see the talk already has a video online. What happens if I the schedule the same talk again?
-Up to you. The talks evolve over time. If you expect your audience has already watched the content on the web,  let me know and I can make sure to cover significantly different / more advanced ground. Or if a recorded talk is *exactly* what you want, let me know that too, and I can stick to a script.
+Public speaking has been a throughline in my career. Plus, naming is hard and I am lazy.
 
-### Can I get you to work on my Clojure- or Datomic-based project?
-Other than conference speaking, I am currently not taking on external consulting projects outside my day job at Nubank.
