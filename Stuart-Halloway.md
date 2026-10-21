@@ -3,3 +3,5 @@ I am a [Clojure](https://clojure.org) committer, and was lead developer and late
 I have spoken at a variety of industry events, including StrangeLoop, Clojure/conj, EuroClojure, ClojureWest, SpeakerConf, QCon, GOTO, OSCON, RailsConf, RubyConf, JavaOne, and NFJS.
 
 I have written three books books and numerous technical articles. Of these, I am most proud of [Programming Clojure](https://www.goodreads.com/work/editions/6025753-programming-clojure), now in its fourth edition.
+
+I have undergraduate and graduate degrees from Duke University. I live in Chapel Hill with my wife Joey. Our four children are in various stages of escaping the nest, leaving my time free for running, boardgaming, sipping peaty Scotch, and following the exploits of two golden retrievers.
