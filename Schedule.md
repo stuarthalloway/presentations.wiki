@@ -16,7 +16,7 @@ This is only a partial list!
 * Dec 1, 2016. [Clojure/conj](http://2016.clojure-conj.org/schedule/). [Simplifying ETL With Clojure and Datomic](https://www.youtube.com/watch?v=oOON--g1PyU).
 * Sept 26-28, 2016. [Strange Loop](https://www.thestrangeloop.com/2016/agility-and-robustness-clojure-spec.html). Agility & Robustness: Clojure spec.
 * Apr 19, 2015. [Northern Virginia Software Symposium](https://nofluffjuststuff.com/conference/reston/2015/04/home).  Clojure and Datomic.
-* Apr 7, 2015. [Philly ETE](http://phillyemergingtech.com/speakers/stuart-halloway/). Datomic and core.async.
+* Apr 7, 2015. [Philly ETE](http://phillyemergingtech.com/speakers/stuart-halloway/). Datomic and [core.async](https://www.infoq.com/presentations/core-async/).
 * Oct 23, 2014. [All Things Open](http://allthingsopen.org/schedule/). Multiple talks on Clojure.
 * Oct 3-4, 2014. [Twin Cities Software Symposium](https://nofluffjuststuff.com/conference/minneapolis/2014/10/home). Multiple talks.
 * August 28, 2014 [TriClojure](http://www.meetup.com/TriClojure/events/201657312/). [[Datomic for the 96 Percent]].
