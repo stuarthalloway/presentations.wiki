@@ -46,6 +46,7 @@ This is only a partial list!
 * March 20, 2013. [Simulation Testing with Simulant](https://www.infoq.com/presentations/Simulation-Testing/).
 * March 18-20, 2012, [Clojure/West](http://clojurewest.org/).
 * February 26, 2013, 37 Signals. Datomic.
-* February 18, 2013, [DevNexus](http://devnexus.com/s/schedule).  [[Clojure in the Field]], [[Concurrent Programming with Clojure]], and [[Simulation Testing]]
+* February 18, 2013, [DevNexus](http://devnexus.com/s/schedule).  [[Clojure in the Field]], [[Concurrent Programming with Clojure]], and [[Simulation Testing]].
+* March 2012, [Clojure/West](http://clojurewest.org/), [Evident Code at Scale](https://www.infoq.com/presentations/Evident-Code-at-Scale).
 * November 19-21, 2009, RubyConf. [Clojure for Ruby Programmers](https://www.youtube.com/watch?v=itwGSXeoplo).
 * November 6, 2009, [Øredev](https://oredev.org). [Concurrent Programming with Clojure](https://vimeo.com/8672404).
